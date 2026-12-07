@@ -32,7 +32,7 @@ val bcprovJdk18onVersion = "1.87"
 plugins {
     id("application")
     id("com.diffplug.spotless") version "8.12.0"
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
 }
 
 application {
