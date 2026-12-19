@@ -5,7 +5,7 @@ version = "1.0.0"
 
 
 val coroutinesVersion = "1.11.0"
-val jacksonVersion = "3.3.0"
+val jacksonVersion = "3.3.1"
 val kluentVersion = "1.73"
 val ktorVersion = "3.6.2"
 val logbackVersion = "1.6.8"
@@ -32,7 +32,7 @@ val bcprovJdk18onVersion = "1.87"
 plugins {
     id("application")
     id("com.diffplug.spotless") version "8.12.0"
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
 }
 
 application {
